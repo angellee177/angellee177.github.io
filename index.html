@@ -1,81 +1,473 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>
-        Progate Project 1
-    </title>
-    <script src="javascript/app.js"></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script> 
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.0.3/js/bootstrap.js"></script>
-    <link rel="stylesheet" href="style/custom.css">
-    <link rel="stylesheet" href="style/responsive.css">
-    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Righteous" />
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-    
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ARP.SYS // Backend Architect</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary-fixed": "#36334d",
+                        "background": "#0e0e0e",
+                        "on-error": "#490106",
+                        "secondary-dim": "#2dd4bf",
+                        "on-surface-variant": "#acabaa",
+                        "primary-container": "#4f46e5",
+                        "surface-bright": "#2c2c2c",
+                        "on-background": "#e7e5e4",
+                        "error": "#ee7d77",
+                        "inverse-on-surface": "#565554",
+                        "surface-container-lowest": "#000000",
+                        "surface-tint": "#a5b4fc",
+                        "surface-container-highest": "#252626",
+                        "surface-variant": "#252626",
+                        "tertiary-container": "#d6d0f1",
+                        "surface": "#0e0e0e",
+                        "primary-fixed": "#e0e7ff",
+                        "on-primary-container": "#c7d2fe",
+                        "surface-container-low": "#131313",
+                        "on-secondary-fixed-variant": "#0f766e",
+                        "surface-container-high": "#1f2020",
+                        "secondary": "#2dd4bf",
+                        "on-secondary-container": "#99f6e4",
+                        "primary": "#818cf8",
+                        "on-secondary-fixed": "#134e4a",
+                        "secondary-fixed": "#ccfbf1",
+                        "outline": "#767575",
+                        "surface-container": "#191a1a",
+                        "primary-fixed-dim": "#c3d4ff",
+                        "primary-dim": "#99b8ff",
+                        "secondary-fixed-dim": "#5fedb0",
+                        "tertiary-dim": "#c8c3e3",
+                        "on-primary": "#1e1b4b",
+                        "secondary-container": "#134e4a",
+                        "on-error-container": "#ff9993",
+                        "surface-dim": "#0e0e0e",
+                        "on-secondary": "#042f2e",
+                        "inverse-primary": "#4f46e5",
+                        "tertiary-fixed": "#d6d0f1",
+                        "on-tertiary-fixed-variant": "#534f6b",
+                        "outline-variant": "#484848",
+                        "tertiary": "#e4dfff",
+                        "on-tertiary": "#524f6a",
+                        "on-surface": "#e7e5e4",
+                        "on-tertiary-container": "#494661",
+                        "on-primary-fixed-variant": "#4338ca",
+                        "error-dim": "#bb5551",
+                        "error-container": "#7f2927",
+                        "on-primary-fixed": "#312e81",
+                        "tertiary-fixed-dim": "#c8c3e3",
+                        "inverse-surface": "#fcf8f8"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Space Grotesk"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .glass-panel {
+            background: rgba(44, 44, 44, 0.6);
+            backdrop-filter: blur(20px);
+        }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0e0e0e; }
+        ::-webkit-scrollbar-thumb { background: #1f2020; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #aec6ff; }
+    </style>
 </head>
-<body>
-    <div class="jumbotron">
-        <div class="header">
-            <div class="header-logo"> <a href="https://progate.com/"  style="color: #f1f1f1; text-decoration: none;">Progate Team B42</a></div>
-            <span class="fa fa-bars menu-icon"></span>
-            <div class="header-list">
-            
-                <a href="https://www.linkedin.com/in/angel-ria-purnama-sari-39a671aa/"  style="color: #f1f1f1; text-decoration: none;">About Me</a>
-                <a href="mailto:angelriapurnamasari17@gmail.com"  style="color: #f1f1f1; text-decoration: none;">Contact Me</a>
-                <a href="https://github.com/angellee177"  style="color: #f1f1f1; text-decoration: none;">My Project</a>
-                
+<body class="bg-background text-on-surface font-body selection:bg-primary/30 selection:text-primary">
+<!-- TopNavBar Shell -->
+<nav class="fixed top-0 w-full z-50 bg-[#0e0e0e]/40 backdrop-blur-2xl shadow-[0px_0px_64px_rgba(129,140,248,0.05)]">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-[1440px] mx-auto">
+<div class="text-xl font-black tracking-tighter text-primary uppercase font-headline">ARP.SYS</div>
+<div class="hidden md:flex items-center gap-8 font-label text-sm font-medium tracking-tight">
+<a class="text-primary border-b-2 border-primary pb-1" href="#hero">Hero</a>
+<a class="text-[#acabaa] hover:text-[#e7e5e4] transition-colors duration-200" href="#about">About</a>
+<a class="text-[#acabaa] hover:text-[#e7e5e4] transition-colors duration-200" href="#tech">Tech</a>
+<a class="text-[#acabaa] hover:text-[#e7e5e4] transition-colors duration-200" href="#projects">Projects</a>
+<a class="text-[#acabaa] hover:text-[#e7e5e4] transition-colors duration-200" href="#architecture">Architecture</a>
+<a class="text-[#acabaa] hover:text-[#e7e5e4] transition-colors duration-200" href="#contact">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-[#2c2c2c]/50 rounded-sm transition-all scale-95 active:scale-90 text-[#aec6ff]">
+<span class="material-symbols-outlined" data-icon="terminal">terminal</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-24 space-y-32 pb-32">
+<!-- Section 1: Hero -->
+<section class="relative px-8 md:px-16 max-w-[1440px] mx-auto overflow-hidden" id="hero">
+<div class="absolute top-0 right-0 -z-10 w-1/2 h-full opacity-20 pointer-events-none">
+<div class="absolute inset-0 bg-gradient-to-br from-primary to-transparent blur-[120px]"></div>
+</div>
+<div class="flex flex-col gap-8 md:w-3/4">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-surface-container-high rounded-sm w-fit border border-outline-variant/15">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse shadow-[0_0_12px_#2dd4bf]"></span>
+<span class="font-label text-[10px] tracking-widest uppercase text-on-surface-variant">System Status: Operational</span>
+</div>
+<h1 class="font-headline text-5xl md:text-8xl font-black tracking-tighter leading-[0.9] text-on-surface">
+                    ANGEL RIA <br/>
+<span class="text-primary italic">PURNAMASARI</span>
+</h1>
+<p class="font-label text-lg md:text-xl text-on-surface-variant max-w-2xl leading-relaxed">
+                    Backend Engineer | <span class="text-on-surface">Kotlin</span> | <span class="text-on-surface">Node.js</span> | <span class="text-on-surface">Distributed Systems</span>
+</p>
+<p class="text-xl md:text-2xl text-on-surface max-w-3xl font-light">
+                    "I design <span class="text-primary font-medium">scalable backend systems</span> that handle real-world complexity, optimize performance, and deliver measurable business impact."
+                </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<a class="px-8 py-4 bg-gradient-to-br from-primary to-primary-container text-on-primary font-label font-bold uppercase tracking-wider rounded-sm hover:scale-[1.02] active:scale-95 transition-transform" href="#projects">
+                        View Projects
+                    </a>
+<a class="px-8 py-4 bg-surface-container-high text-on-surface font-label font-bold uppercase tracking-wider rounded-sm hover:bg-surface-bright border border-outline-variant/15 transition-all" href="#contact">
+                        Contact Me
+                    </a>
+</div>
+</div>
+</section>
+<!-- Section 2: About Me (Asymmetric Layout) -->
+<section class="px-8 md:px-16 max-w-[1440px] mx-auto" id="about">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+<div class="md:col-span-4 space-y-6">
+<h2 class="font-headline text-3xl font-bold tracking-tighter text-primary uppercase">// CORE_IDENTITY</h2>
+<div class="aspect-square bg-surface-container-low rounded-sm overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:grayscale-0 transition-all duration-700" data-alt="Professional portrait of a female software engineer in a modern dark studio setting with subtle blue neon accent lighting" src="https://lh3.googleusercontent.com/aida/ADBb0uhvyStzuh2C7ZbxUyuiYYGgoBFdufvTr9U5Ki1p05bVGPTs9iBJ_QF3n_k-pYF6GbZYAiZRENGpzCQSSX0KK6qXNIlHBiMjZtApw75epeYZ9FJ7ZrMNfMAIH-buv4Nh8tACoF09O7biYCTx2xjCO-Mi9bFDc22QN1RBttzrxAs2lltcbArk5pySjqN_IBmxNRIlzC-L__pSHNHmi7EvglLscD2JoBKMb3774b1IH8h6cwBuKVe5QZGqFoBw5W9pn2YFNZA0eI27tg"/>
+</div>
+</div>
+<div class="md:col-span-8 space-y-12">
+<div class="space-y-6 text-xl leading-relaxed">
+<p class="text-on-surface-variant">
+                            With over <span class="text-on-surface font-semibold">5 years of specialized experience</span> in backend engineering, my focus lies in constructing robust financial and hospitality infrastructures. I thrive at the intersection of complex logic and high-volume data.
+                        </p>
+<p>
+                            My approach is defined by <span class="text-secondary italic">Technical Precision</span>. I don't just write code; I architect systems with high-signal focus on performance metrics and reliability.
+                        </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+<div class="p-8 bg-surface-container-low border-t-2 border-primary">
+<h3 class="font-label text-sm text-on-surface-variant uppercase tracking-widest mb-4">Metric Impact 01</h3>
+<div class="font-headline text-5xl font-black text-on-surface mb-2">90%</div>
+<p class="text-on-surface-variant font-label text-xs uppercase tracking-wider">Performance improvement in user profile modules via architectural refactoring.</p>
+</div>
+<div class="p-8 bg-surface-container-low border-t-2 border-secondary">
+<h3 class="font-label text-sm text-on-surface-variant uppercase tracking-widest mb-4">Metric Impact 02</h3>
+<div class="font-headline text-5xl font-black text-on-surface mb-2">80%</div>
+<p class="text-on-surface-variant font-label text-xs uppercase tracking-wider">Reduction in manual operational workload through automated payment pipelines.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Tech Stack (Bento Grid) -->
+<section class="px-8 md:px-16 max-w-[1440px] mx-auto" id="tech">
+<h2 class="font-headline text-3xl font-bold tracking-tighter text-primary uppercase mb-12">// TECH_STACK</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+<!-- Languages -->
+<div class="col-span-2 p-6 bg-surface-container-low flex flex-col justify-between">
+<span class="font-label text-[10px] text-on-surface-variant tracking-[0.2em] uppercase">Languages</span>
+<div class="flex flex-wrap gap-3 mt-4">
+<span class="font-label text-sm px-3 py-1 bg-surface-container-highest">KOTLIN</span>
+<span class="font-label text-sm px-3 py-1 bg-surface-container-highest">NODE.JS</span>
+<span class="font-label text-sm px-3 py-1 bg-surface-container-highest">TYPESCRIPT</span>
+<span class="font-label text-sm px-3 py-1 bg-surface-container-highest">C++</span>
+</div>
+</div>
+<!-- Architecture -->
+<div class="col-span-2 lg:col-span-3 p-6 bg-surface-container-high flex flex-col justify-between">
+<span class="font-label text-[10px] text-on-surface-variant tracking-[0.2em] uppercase">Architecture</span>
+<div class="flex flex-wrap gap-3 mt-4">
+<span class="font-label text-sm px-3 py-1 bg-primary/10 text-primary border border-primary/20">MICROSERVICES</span>
+<span class="font-label text-sm px-3 py-1 bg-primary/10 text-primary border border-primary/20">EVENT-DRIVEN</span>
+<span class="font-label text-sm px-3 py-1 bg-primary/10 text-primary border border-primary/20">CQRS</span>
+<span class="font-label text-sm px-3 py-1 bg-primary/10 text-primary border border-primary/20">EVENT SOURCING</span>
+</div>
+</div>
+<!-- DB -->
+<div class="col-span-2 lg:col-span-1 p-6 bg-surface-container-low flex flex-col justify-between">
+<span class="font-label text-[10px] text-on-surface-variant tracking-[0.2em] uppercase">Database</span>
+<div class="mt-4 space-y-2">
+<div class="text-sm font-label">PostgreSQL</div>
+<div class="text-sm font-label">MongoDB</div>
+<div class="text-sm font-label">MySQL</div>
+</div>
+</div>
+<!-- Infra -->
+<div class="col-span-2 lg:col-span-2 p-6 bg-surface-container-low border-l border-outline-variant/15 flex flex-col justify-between">
+<span class="font-label text-[10px] text-on-surface-variant tracking-[0.2em] uppercase">Infrastructure</span>
+<div class="flex items-center gap-4 mt-4">
+<span class="material-symbols-outlined text-3xl" data-icon="cloud">cloud</span>
+<div class="font-label text-xs">Docker / K8s / GCP</div>
+</div>
+</div>
+<!-- Frameworks -->
+<div class="col-span-4 p-6 bg-surface-container-lowest border border-outline-variant/10">
+<span class="font-label text-[10px] text-on-surface-variant tracking-[0.2em] uppercase">Frameworks &amp; Tools</span>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-6">
+<div class="flex flex-col gap-1">
+<span class="text-xs text-on-surface-variant uppercase tracking-tighter">Backend</span>
+<span class="text-sm">NestJS, Ktor, Express</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-xs text-on-surface-variant uppercase tracking-tighter">API</span>
+<span class="text-sm">GraphQL, REST</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-xs text-on-surface-variant uppercase tracking-tighter">CI/CD</span>
+<span class="text-sm">GitHub Actions</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-xs text-on-surface-variant uppercase tracking-tighter">Docs</span>
+<span class="text-sm">Swagger, Postman</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Key Projects (Google Interview Style) -->
+<section class="px-8 md:px-16 max-w-[1440px] mx-auto" id="projects">
+<div class="flex justify-between items-end mb-16">
+<h2 class="font-headline text-3xl font-bold tracking-tighter text-primary uppercase">// PROJECT_LOGS</h2>
+<span class="font-label text-[10px] text-on-surface-variant">SELECTED CASE STUDIES</span>
+</div>
+<div class="space-y-1">
+<!-- Project 1 -->
+<div class="group grid grid-cols-1 md:grid-cols-12 gap-8 py-12 px-8 bg-surface-container-low hover:bg-surface-container-high transition-colors border-l-4 border-transparent hover:border-primary">
+<div class="md:col-span-1">
+<span class="font-label text-2xl font-bold opacity-20 group-hover:opacity-100 transition-opacity">01</span>
+</div>
+<div class="md:col-span-7 space-y-4">
+<h3 class="text-2xl font-bold text-on-surface">Location Distance &amp; Picker System</h3>
+<p class="text-on-surface-variant leading-relaxed">Scaling location matching for high-velocity worker dispatch.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+<div>
+<h4 class="font-label text-[10px] text-primary uppercase tracking-widest mb-1">Problem</h4>
+<p class="text-sm font-light italic">Inaccurate geolocation distance scaling led to high latencies and increased compute costs.</p>
+</div>
+<div>
+<h4 class="font-label text-[10px] text-secondary uppercase tracking-widest mb-1">Solution</h4>
+<p class="text-sm font-light italic">Optimized spatial queries using PostGIS indexed clustering and custom geo-hashing.</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 flex flex-col justify-center border-l border-outline-variant/15 pl-8">
+<div class="font-label text-[10px] text-on-surface-variant mb-2">IMPACT_METRIC</div>
+<div class="text-3xl font-bold text-secondary">20% <span class="text-xs font-normal">Cost Reduction</span></div>
+<div class="text-xs text-on-surface-variant mt-1 italic">Scaling for 6,000+ Businesses</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="group grid grid-cols-1 md:grid-cols-12 gap-8 py-12 px-8 bg-surface-container-low hover:bg-surface-container-high transition-colors border-l-4 border-transparent hover:border-primary">
+<div class="md:col-span-1">
+<span class="font-label text-2xl font-bold opacity-20 group-hover:opacity-100 transition-opacity">02</span>
+</div>
+<div class="md:col-span-7 space-y-4">
+<h3 class="text-2xl font-bold text-on-surface">Regional Rate Validation Pipeline</h3>
+<p class="text-on-surface-variant leading-relaxed">Handling historical inconsistency in payment data across diverse regions.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+<div>
+<h4 class="font-label text-[10px] text-primary uppercase tracking-widest mb-1">Trade-off</h4>
+<p class="text-sm font-light italic">Selected extensive data preprocessing over runtime computation to ensure strict ACID compliance for financial accuracy.</p>
+</div>
+<div>
+<h4 class="font-label text-[10px] text-secondary uppercase tracking-widest mb-1">Tech Stack</h4>
+<p class="text-sm font-light italic">Kotlin, Ktor, PostgreSQL, Redis Caching Layer.</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 flex flex-col justify-center border-l border-outline-variant/15 pl-8">
+<div class="font-label text-[10px] text-on-surface-variant mb-2">IMPACT_METRIC</div>
+<div class="text-3xl font-bold text-secondary">80% <span class="text-xs font-normal">Manual Reduction</span></div>
+<div class="text-xs text-on-surface-variant mt-1 italic">Automated validation for Payment Teams</div>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="group grid grid-cols-1 md:grid-cols-12 gap-8 py-12 px-8 bg-surface-container-low hover:bg-surface-container-high transition-colors border-l-4 border-transparent hover:border-primary">
+<div class="md:col-span-1">
+<span class="font-label text-2xl font-bold opacity-20 group-hover:opacity-100 transition-opacity">03</span>
+</div>
+<div class="md:col-span-7 space-y-4">
+<h3 class="text-2xl font-bold text-on-surface">High-Performance User Core</h3>
+<p class="text-on-surface-variant leading-relaxed">Architectural refactor for high-concurrency profile access.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+<div>
+<h4 class="font-label text-[10px] text-primary uppercase tracking-widest mb-1">Strategy</h4>
+<p class="text-sm font-light italic">Transitioned from monolithic queries to optimized read-models with aggressive TTL-based caching.</p>
+</div>
+<div>
+<h4 class="font-label text-[10px] text-secondary uppercase tracking-widest mb-1">Constraint</h4>
+<p class="text-sm font-light italic">Maintained 100% cache consistency using event-driven invalidation logic via Kafka.</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 flex flex-col justify-center border-l border-outline-variant/15 pl-8">
+<div class="font-label text-[10px] text-on-surface-variant mb-2">IMPACT_METRIC</div>
+<div class="text-3xl font-bold text-secondary">90% <span class="text-xs font-normal">Speed Boost</span></div>
+<div class="text-xs text-on-surface-variant mt-1 italic">Latency reduced from 1.2s to 120ms</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Architecture Deep Dive -->
+<section class="px-8 md:px-16 max-w-[1440px] mx-auto bg-surface-container-low/30 py-24" id="architecture">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="space-y-8">
+<h2 class="font-headline text-3xl font-bold tracking-tighter text-primary uppercase">// ARCHITECTURE_MANIFESTO</h2>
+<div class="space-y-6">
+<div class="flex gap-4">
+<span class="text-primary font-label pt-1 text-sm">01</span>
+<div>
+<h3 class="text-xl font-bold mb-2">CQRS &amp; Event Sourcing</h3>
+<p class="text-on-surface-variant">Decoupling write and read operations to ensure horizontal scalability. Utilizing event logs as the single source of truth for auditability and replayability.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="text-primary font-label pt-1 text-sm">02</span>
+<div>
+<h3 class="text-xl font-bold mb-2">Fault Tolerance</h3>
+<p class="text-on-surface-variant">Implementing circuit breakers and dead-letter queues to prevent cascading failures in distributed environments.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="text-primary font-label pt-1 text-sm">03</span>
+<div>
+<h3 class="text-xl font-bold mb-2">The CAP Trade-off</h3>
+<p class="text-on-surface-variant">Deep understanding of Availability vs Consistency. Choosing CP for financial ledgers and AP for user notification systems.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Conceptual Diagram -->
+<div class="relative p-8 bg-surface-container-lowest border border-outline-variant/20 rounded-sm font-label text-[10px]">
+<div class="flex justify-between items-center mb-10 pb-4 border-b border-outline-variant/10">
+<span class="text-on-surface-variant">EVENT-DRIVEN FLOW DIAGRAM_v2.0</span>
+<span class="text-secondary">SYSTEM: LIVE</span>
+</div>
+<div class="flex flex-col gap-12 items-center">
+<div class="px-6 py-3 border border-primary text-primary">CLIENT_GATEWAY</div>
+<div class="w-px h-12 bg-outline-variant/30 relative">
+<div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-2 h-2 bg-primary rotate-45"></div>
+</div>
+<div class="flex gap-8">
+<div class="px-4 py-8 bg-surface-container-high border-t-2 border-primary-container text-center w-32">CMD_SERVICE<br/>(WRITE)</div>
+<div class="flex items-center">
+<div class="h-px w-20 bg-secondary relative">
+<div class="absolute right-0 top-1/2 -translate-y-1/2 w-2 h-2 bg-secondary rounded-full"></div>
+</div>
+</div>
+<div class="px-4 py-8 bg-surface-container-high border-t-2 border-secondary text-center w-32">KAFKA_BUS</div>
+<div class="flex items-center">
+<div class="h-px w-20 bg-secondary relative">
+<div class="absolute right-0 top-1/2 -translate-y-1/2 w-2 h-2 bg-secondary rounded-full"></div>
+</div>
+</div>
+<div class="px-4 py-8 bg-surface-container-high border-t-2 border-primary text-center w-32">PROJ_SERVICE<br/>(READ)</div>
+</div>
+<div class="w-px h-12 bg-outline-variant/30"></div>
+<div class="px-6 py-3 border border-outline-variant/50 text-on-surface-variant">ELASTICSEARCH_CLUSTER</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 6: Work Experience -->
+<section class="px-8 md:px-16 max-w-[1440px] mx-auto" id="experience">
+<h2 class="font-headline text-3xl font-bold tracking-tighter text-primary uppercase mb-12">// WORK_HISTORY</h2>
+<div class="space-y-0.5">
+<!-- Exp 1 -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center p-8 bg-surface-container-low border-b border-outline-variant/10">
+<div>
+<h3 class="text-xl font-bold">Supp App</h3>
+<p class="font-label text-xs text-on-surface-variant uppercase tracking-widest mt-1">Backend Architect (Core Infrastructure)</p>
+</div>
+<div class="mt-4 md:mt-0 font-label text-sm text-primary">2021 — PRESENT</div>
+</div>
+<!-- Exp 2 -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center p-8 bg-surface-container-low border-b border-outline-variant/10">
+<div>
+<h3 class="text-xl font-bold">AIA Group</h3>
+<p class="font-label text-xs text-on-surface-variant uppercase tracking-widest mt-1">Backend Engineer (FinTech Specialist)</p>
+</div>
+<div class="mt-4 md:mt-0 font-label text-sm text-primary">2020 — 2021</div>
+</div>
+<!-- Exp 3 -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center p-8 bg-surface-container-low">
+<div>
+<h3 class="text-xl font-bold">QuarkSpark</h3>
+<p class="font-label text-xs text-on-surface-variant uppercase tracking-widest mt-1">Junior Software Engineer</p>
+</div>
+<div class="mt-4 md:mt-0 font-label text-sm text-primary">2019 — 2020</div>
+</div>
+</div>
+</section>
+<!-- Section 7: Contact -->
+<section class="px-8 md:px-16 max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-16" id="contact">
+<div class="space-y-8">
+<h2 class="font-headline text-3xl font-bold tracking-tighter text-primary uppercase">// ESTABLISH_CONNECTION</h2>
+<p class="text-xl text-on-surface-variant">Looking for a systems architect who understands the depth of the stack? Let's discuss your next high-scale project.</p>
+<div class="space-y-4 font-label">
+<a class="flex items-center gap-4 text-on-surface hover:text-primary transition-colors" href="mailto:hello@arp.sys">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+<span>hello@arp.sys</span>
+</a>
+<div class="flex gap-6 pt-4">
+<a class="p-3 bg-surface-container-high rounded-sm hover:bg-primary/20 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="code">code</span>
+</a>
+<a class="p-3 bg-surface-container-high rounded-sm hover:bg-primary/20 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="hub">hub</span>
+</a>
+<a class="p-3 bg-surface-container-high rounded-sm hover:bg-primary/20 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="terminal">terminal</span>
+</a>
+</div>
+</div>
+</div>
+<form class="space-y-4 p-8 bg-surface-container-low border border-outline-variant/10 rounded-sm">
+<div class="space-y-1">
+<label class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant">Identity</label>
+<input class="w-full bg-surface-container-highest border-none focus:ring-1 focus:ring-primary/50 font-label text-sm px-4 py-3 rounded-sm placeholder:text-on-surface-variant/30" placeholder="Your Name" type="text"/>
+</div>
+<div class="space-y-1">
+<label class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant">Endpoint</label>
+<input class="w-full bg-surface-container-highest border-none focus:ring-1 focus:ring-primary/50 font-label text-sm px-4 py-3 rounded-sm placeholder:text-on-surface-variant/30" placeholder="email@example.com" type="email"/>
+</div>
+<div class="space-y-1">
+<label class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant">Payload</label>
+<textarea class="w-full bg-surface-container-highest border-none focus:ring-1 focus:ring-primary/50 font-label text-sm px-4 py-3 rounded-sm placeholder:text-on-surface-variant/30" placeholder="System message..." rows="4"></textarea>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary font-label font-bold uppercase tracking-widest hover:brightness-110 transition-all" type="submit">Execute Transfer</button>
+</form>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full py-12 border-t border-[#484848]/15 bg-[#000000]">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 w-full gap-6">
+<div class="text-[#aec6ff] font-bold font-label text-[10px] tracking-widest uppercase">
+                © 2024 ANGEL RIA PURNAMASARI // SYSTEM_ARCHITECT
             </div>
-        </diV>
-        <div style="padding-top: 30px"></div>
-        <img src="style/img/photo_2020-03-28_09-56-21.jpg" class="profile" height="auto" width="150px" alt="">
-        <h1 style="color: #f1f1f1; font-family:righteous; text-align: center; padding-top: 20px; cursor: pointer">I'm Angel Ria Purnamasari</h1>
-        <h6 class="text-center" style="color:#f1f1f1; font-family:righteous">Laravel Developer</h6>
-    </div>
-    <div class="main">
-        <div class="row">
-            
-        </div>
-        <div class="contents-item">
-            <img src="style/img/my_recipes.jpg" height="300px" width="360px" alt="">
-            <h4 class="text-center"><a href="https://github.com/angellee177/myrecipes"  style=" text-decoration: none;">Yummy ! Recipes Website</a></h4>
-            <p class="text-contents">
-                Yummy ! is a monolid website using Ruby on rails with postgresql as the database, 
-                i also using gravatar for the default user profile, using authorization to make
-                different user access, so only admin can delete another user post.
-            </p>
-        </div>
-        <div class="contents-item">
-            <img src="style/img/vuex_todo_manager.png"  height="300px" width="360px" alt="">
-            <h4 class="text-center"><a href="https://github.com/angellee177/simple_vuex_todo"  style="text-decoration: none;">Todo Manager</a></h4>
-            <p lass="text-contents">
-                This is a simple todo-list using Vue.js with Vuex,
-                where user can update and delete the todo-list without need to reload the page,
-                because we already using state-management to handle it.
-            </p>
-        </div>
-        <div class="contents-item">
-            <img src="style/img/garage.png" height="300px" width="360px" alt="">
-            <h4 class="text-center"><a href="https://github.com/angellee177/skripsi"  style="text-decoration: none;">Garage</a></h4>
-            <p class="text-contents">
-               this is actually a monolid website for my final project as a requirement to graduation from college,
-               it's also using Ruby on rails and postgresql, so montir salaries are based on their performance,
-               everytime montir finish a reparation car, they will got commission.
-            </p>
-        </div>
-    </div>
-    <div class="clear"></div>
-    <div class="footer">
-        <div class="footer-logo">Angel Lee</div>
-        <div class="footer-list">
-          <ul>
-            <li><a href="https://www.linkedin.com/in/angel-ria-purnama-sari-39a671aa/"  style="color: #f1f1f1; text-decoration: none;">About Me</a></li>
-            <li><a href="mailto:angelriapurnamasari17@gmail.com"  style="color: #f1f1f1; text-decoration: none;">Contact Me</a></li>
-            <li><a href="https://github.com/angellee177"  style="color: #f1f1f1; text-decoration: none;">My Project</a></li>
-          </ul>
-        </div>
-    </div>
-</body>
-</html>
+<div class="flex gap-8 font-label text-[10px] tracking-widest uppercase">
+<a class="text-[#acabaa] hover:text-[#aec6ff] transition-colors opacity-80 hover:opacity-100" href="#">GitHub</a>
+<a class="text-[#acabaa] hover:text-[#aec6ff] transition-colors opacity-80 hover:opacity-100" href="#">LinkedIn</a>
+<a class="text-[#acabaa] hover:text-[#aec6ff] transition-colors opacity-80 hover:opacity-100" href="#">Hashnode</a>
+</div>
+<div class="text-[#06b77f] font-label text-[10px] tracking-[0.3em]">
+                UPTIME: 99.99%
+            </div>
+</div>
+</footer>
+</body></html>
