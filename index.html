@@ -3,7 +3,9 @@
 <html class="dark" lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Angel Portfolio</title>
+<title>Angel Lee | Backend Engineer</title>
+<meta name="description" content="Backend Engineer with 5+ years building scalable systems in Kotlin, Node.js and microservices. Ex-AIA Singapore.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>A</text></svg>">
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
@@ -104,10 +106,21 @@
             <a class="nav-link text-[#acabaa] hover:text-[#e7e5e4] transition-colors duration-200" href="#contact" data-section="contact">Contact</a>
         </div>
         <div class="flex items-center gap-4">
-            <button class="p-2 hover:bg-[#2c2c2c]/50 rounded-sm transition-all scale-95 active:scale-90 text-[#aec6ff]">
+            <button id="terminal-btn" class="p-2 hover:bg-[#2c2c2c]/50 rounded-sm transition-all scale-95 active:scale-90 text-[#aec6ff]" title="Open terminal">
                 <span class="material-symbols-outlined" data-icon="terminal">terminal</span>
             </button>
+            <button id="mobile-menu-btn" class="md:hidden p-2 hover:bg-[#2c2c2c]/50 rounded-sm transition-all text-[#aec6ff]">
+                <span class="material-symbols-outlined" data-icon="menu">menu</span>
+            </button>
         </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden px-8 pb-4 font-label text-sm font-medium tracking-tight space-y-3">
+        <a class="block text-[#acabaa] hover:text-[#e7e5e4] py-2" href="#home">Home</a>
+        <a class="block text-[#acabaa] hover:text-[#e7e5e4] py-2" href="#about">About</a>
+        <a class="block text-[#acabaa] hover:text-[#e7e5e4] py-2" href="#projects">Projects</a>
+        <a class="block text-[#acabaa] hover:text-[#e7e5e4] py-2" href="#tech">Tech</a>
+        <a class="block text-[#acabaa] hover:text-[#e7e5e4] py-2" href="#contact">Contact</a>
+    </div>
     </div>
 </nav>
 <script>
@@ -170,7 +183,7 @@ document.addEventListener('DOMContentLoaded', function () {
 <span class="text-primary italic">Lee</span>
 </h1>
 <p class="font-label text-lg md:text-xl text-on-surface-variant max-w-2xl">
-                    <span class="text-on-surface">Backend Engineer</span> <span class="mx-2">|</span> <span class="text-on-surface">Ex-AIA Singapore</span> <span class="mx-2">|</span> <span class="text-on-surface">Kotlin</span>, <span class="text-on-surface">Golang</span>, <span class="text-on-surface">Typescript</span>, <span class="text-on-surface">Javascript</span> <span class="mx-2">|</span> <span class="text-on-surface">ACS Certified</span> <span class="mx-2">|</span> <span class="text-on-surface">Streamlined ops for 80% efficiency gains</span> <span class="mx-2">|</span> <span class="text-on-surface">Building Scalable Solutions ✨</span>
+                    <span class="text-on-surface">Backend Engineer</span> <span class="mx-2">|</span> <span class="text-on-surface">Kotlin & Microservices</span> <span class="mx-2">|</span> <span class="text-on-surface">Ex-AIA Singapore</span>
 </p>
 <p class="text-xl md:text-2xl text-on-surface max-w-3xl font-light">
                     "I design <span class="text-primary font-medium">scalable backend systems</span> that handle real-world complexity, optimize performance, and deliver measurable business impact."
@@ -215,7 +228,65 @@ document.addEventListener('DOMContentLoaded', function () {
 </div>
 </div>
 </section>
-<!-- Section 3: Tech Stack (Bento Grid) -->
+<!-- Section 3: Projects -->
+<section class="px-8 md:px-16 max-w-[1440px] mx-auto" id="projects">
+<div class="flex justify-between items-end mb-16">
+<h2 class="font-headline text-3xl font-bold tracking-tighter text-primary uppercase">Projects</h2>
+<span class="font-label text-[10px] text-on-surface-variant">SELECTED WORK</span>
+</div>
+<div class="space-y-1">
+<a href="https://angellee177.github.io/deutsch_rpg_game/" target="_blank" class="group grid grid-cols-1 md:grid-cols-12 gap-8 py-12 px-8 bg-surface-container-low hover:bg-surface-container-high transition-colors border-l-4 border-transparent hover:border-primary block no-underline">
+<div class="md:col-span-5 flex items-center">
+<img src="style/img/wortheld-game.png" alt="Wortheld German RPG gameplay" class="rounded-lg shadow-lg w-full object-cover border border-outline-variant/15 group-hover:border-primary/40 transition-colors">
+</div>
+<div class="md:col-span-4 space-y-4 flex flex-col justify-center">
+<div class="flex items-center gap-3">
+<h3 class="text-2xl font-bold text-on-surface">Wortheld</h3>
+<span class="font-label text-[10px] bg-primary/15 text-primary px-2 py-0.5 rounded-sm uppercase tracking-widest">Live</span>
+</div>
+<p class="text-on-surface-variant leading-relaxed">A pixel art RPG for learning German from A1 to B2. Fight monsters by answering grammar questions, learn 1,300+ words, and explore 9 areas with bosses that test your German level.</p>
+<div class="grid grid-cols-2 gap-4 pt-2">
+<div>
+<h4 class="font-label text-[10px] text-primary uppercase tracking-widest mb-1">Stack</h4>
+<p class="text-sm font-light italic">Vanilla JS, Supabase, GitHub Pages, Docker</p>
+</div>
+<div>
+<h4 class="font-label text-[10px] text-secondary uppercase tracking-widest mb-1">Features</h4>
+<p class="text-sm font-light italic">Spaced repetition, grammar gate, speech recognition, 12 Kapitel</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-3 flex flex-col justify-center border-l border-outline-variant/15 pl-8">
+<div class="font-label text-[10px] text-on-surface-variant mb-2">CONTENT</div>
+<div class="text-3xl font-bold text-secondary">1,300+ <span class="text-xs font-normal">Words</span></div>
+<div class="text-xs text-on-surface-variant mt-1 italic">12 Kapitel, 67 Grammar Topics</div>
+<div class="text-3xl font-bold text-secondary mt-4">A1 <span class="text-xs font-normal">to B2</span></div>
+<div class="text-xs text-on-surface-variant mt-1 italic">Full CEFR progression with mastery gates</div>
+</div>
+</a>
+<div class="group grid grid-cols-1 md:grid-cols-12 gap-8 py-12 px-8 bg-surface-container-low hover:bg-surface-container-high transition-colors border-l-4 border-transparent hover:border-primary">
+<div class="md:col-span-1"><span class="font-label text-2xl font-bold opacity-20 group-hover:opacity-100 transition-opacity">02</span></div>
+<div class="md:col-span-7 space-y-4">
+<h3 class="text-2xl font-bold text-on-surface">Shift Location Distance &amp; Shift Picker</h3>
+<p class="text-on-surface-variant leading-relaxed">Optimized geolocation queries using PostGIS, reducing compute costs by 20% for 6,000+ businesses.</p>
+</div>
+<div class="md:col-span-4 flex flex-col justify-center border-l border-outline-variant/15 pl-8">
+<div class="text-3xl font-bold text-secondary">20% <span class="text-xs font-normal">Cost Reduction</span></div>
+</div>
+</div>
+<div class="group grid grid-cols-1 md:grid-cols-12 gap-8 py-12 px-8 bg-surface-container-low hover:bg-surface-container-high transition-colors border-l-4 border-transparent hover:border-primary">
+<div class="md:col-span-1"><span class="font-label text-2xl font-bold opacity-20 group-hover:opacity-100 transition-opacity">03</span></div>
+<div class="md:col-span-7 space-y-4">
+<h3 class="text-2xl font-bold text-on-surface">Regional Rate Validation Pipeline</h3>
+<p class="text-on-surface-variant leading-relaxed">Automated payment validation with ACID compliance, cutting 80% of manual workload.</p>
+</div>
+<div class="md:col-span-4 flex flex-col justify-center border-l border-outline-variant/15 pl-8">
+<div class="text-3xl font-bold text-secondary">80% <span class="text-xs font-normal">Manual Reduction</span></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Tech Stack (Bento Grid) -->
 <section class="px-8 md:px-16 max-w-[1440px] mx-auto" id="tech">
 <h2 class="font-headline text-3xl font-bold tracking-tighter text-primary uppercase mb-12">Tech Stack & Skills</h2>
 <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
@@ -323,95 +394,6 @@ document.addEventListener('DOMContentLoaded', function () {
     <div class="mt-2 text-sm text-on-surface-variant">Available upon request</div>
 </div>
 </section>
-<!-- Section 4: Projects -->
-<section class="px-8 md:px-16 max-w-[1440px] mx-auto" id="projects">
-<div class="flex justify-between items-end mb-16">
-<h2 class="font-headline text-3xl font-bold tracking-tighter text-primary uppercase">Projects</h2>
-<span class="font-label text-[10px] text-on-surface-variant">SELECTED WORK</span>
-</div>
-<div class="space-y-1">
-<!-- Wortheld -->
-<a href="https://angellee177.github.io/deutsch_rpg_game/" target="_blank" class="group grid grid-cols-1 md:grid-cols-12 gap-8 py-12 px-8 bg-surface-container-low hover:bg-surface-container-high transition-colors border-l-4 border-transparent hover:border-primary block no-underline">
-<div class="md:col-span-5 flex items-center">
-<img src="style/img/wortheld-game.png" alt="Wortheld German RPG gameplay" class="rounded-lg shadow-lg w-full object-cover border border-outline-variant/15 group-hover:border-primary/40 transition-colors">
-</div>
-<div class="md:col-span-4 space-y-4 flex flex-col justify-center">
-<div class="flex items-center gap-3">
-<h3 class="text-2xl font-bold text-on-surface">Wortheld</h3>
-<span class="font-label text-[10px] bg-primary/15 text-primary px-2 py-0.5 rounded-sm uppercase tracking-widest">Live</span>
-</div>
-<p class="text-on-surface-variant leading-relaxed">A pixel art RPG for learning German from A1 to B2. Fight monsters by answering grammar questions, learn 1,300+ words, master 12 Netzwerk Neu chapters, and explore 9 areas with bosses that test your German level.</p>
-<div class="grid grid-cols-2 gap-4 pt-2">
-<div>
-<h4 class="font-label text-[10px] text-primary uppercase tracking-widest mb-1">Stack</h4>
-<p class="text-sm font-light italic">Vanilla JS, Supabase, GitHub Pages, Docker</p>
-</div>
-<div>
-<h4 class="font-label text-[10px] text-secondary uppercase tracking-widest mb-1">Features</h4>
-<p class="text-sm font-light italic">Spaced repetition, grammar gate, speech recognition, 12 Kapitel</p>
-</div>
-</div>
-</div>
-<div class="md:col-span-3 flex flex-col justify-center border-l border-outline-variant/15 pl-8">
-<div class="font-label text-[10px] text-on-surface-variant mb-2">CONTENT</div>
-<div class="text-3xl font-bold text-secondary">1,300+ <span class="text-xs font-normal">Words</span></div>
-<div class="text-xs text-on-surface-variant mt-1 italic">12 Kapitel, 67 Grammar Topics</div>
-<div class="text-3xl font-bold text-secondary mt-4">A1 <span class="text-xs font-normal">to B2</span></div>
-<div class="text-xs text-on-surface-variant mt-1 italic">Full CEFR progression with mastery gates</div>
-</div>
-</a>
-<!-- Shift Location -->
-<div class="group grid grid-cols-1 md:grid-cols-12 gap-8 py-12 px-8 bg-surface-container-low hover:bg-surface-container-high transition-colors border-l-4 border-transparent hover:border-primary">
-<div class="md:col-span-1">
-<span class="font-label text-2xl font-bold opacity-20 group-hover:opacity-100 transition-opacity">02</span>
-</div>
-<div class="md:col-span-7 space-y-4">
-<h3 class="text-2xl font-bold text-on-surface">Shift Location Distance &amp; Shift Picker</h3>
-<p class="text-on-surface-variant leading-relaxed">Optimized geolocation distance scaling for shift management.</p>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
-<div>
-<h4 class="font-label text-[10px] text-primary uppercase tracking-widest mb-1">Problem</h4>
-<p class="text-sm font-light italic">Inaccurate geolocation distance scaling led to high latencies and increased compute costs.</p>
-</div>
-<div>
-<h4 class="font-label text-[10px] text-secondary uppercase tracking-widest mb-1">Solution</h4>
-<p class="text-sm font-light italic">Optimized spatial queries using PostGIS indexed clustering and custom geo-hashing.</p>
-</div>
-</div>
-</div>
-<div class="md:col-span-4 flex flex-col justify-center border-l border-outline-variant/15 pl-8">
-<div class="font-label text-[10px] text-on-surface-variant mb-2">IMPACT_METRIC</div>
-<div class="text-3xl font-bold text-secondary">20% <span class="text-xs font-normal">Cost Reduction</span></div>
-<div class="text-xs text-on-surface-variant mt-1 italic">Scaling for 6,000+ Businesses</div>
-</div>
-</div>
-<!-- Regional Rate Validation -->
-<div class="group grid grid-cols-1 md:grid-cols-12 gap-8 py-12 px-8 bg-surface-container-low hover:bg-surface-container-high transition-colors border-l-4 border-transparent hover:border-primary">
-<div class="md:col-span-1">
-<span class="font-label text-2xl font-bold opacity-20 group-hover:opacity-100 transition-opacity">03</span>
-</div>
-<div class="md:col-span-7 space-y-4">
-<h3 class="text-2xl font-bold text-on-surface">Regional Rate Validation Pipeline</h3>
-<p class="text-on-surface-variant leading-relaxed">Handling historical inconsistency in payment data across diverse regions.</p>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
-<div>
-<h4 class="font-label text-[10px] text-primary uppercase tracking-widest mb-1">Trade-off</h4>
-<p class="text-sm font-light italic">Selected extensive data preprocessing over runtime computation to ensure strict ACID compliance for financial accuracy.</p>
-</div>
-<div>
-<h4 class="font-label text-[10px] text-secondary uppercase tracking-widest mb-1">Tech Stack</h4>
-<p class="text-sm font-light italic">Kotlin, Ktor, PostgreSQL, Redis Caching Layer.</p>
-</div>
-</div>
-</div>
-<div class="md:col-span-4 flex flex-col justify-center border-l border-outline-variant/15 pl-8">
-<div class="font-label text-[10px] text-on-surface-variant mb-2">IMPACT_METRIC</div>
-<div class="text-3xl font-bold text-secondary">80% <span class="text-xs font-normal">Manual Reduction</span></div>
-<div class="text-xs text-on-surface-variant mt-1 italic">Automated validation for Payment Teams</div>
-</div>
-</div>
-</div>
-</section>
 <!-- Section 6: Work Experience -->
 <section class="px-8 md:px-16 max-w-[1440px] mx-auto" id="experience">
 <h2 class="font-headline text-3xl font-bold tracking-tighter text-primary uppercase mb-12">Work Experience</h2>
@@ -422,12 +404,9 @@ document.addEventListener('DOMContentLoaded', function () {
         <h3 class="text-xl font-bold">Supp App</h3>
         <p class="font-label text-xs text-on-surface-variant uppercase tracking-widest mt-1">Backend Engineer</p>
         <ul class="list-disc ml-6 mt-2 text-sm text-on-surface-variant">
-            <li>Built and maintained the Supp distances and location picker feature, enabling 1,000+ workers/day to identify shift locations and helping 6,000+ business managers reduce costs by 20% through efficient hiring based on proximity.</li>
-            <li>Developed regional minimum rates and Public Holiday feature, resulting in an 80% reduction in the payment team workload.</li>
-            <li>Designed and implemented the "Edit Business Profile" feature, leveraging fault-tolerant and scalable architectures.</li>
-            <li>Resolved critical live system issues as part of an on-call team, reducing customer-reported issues by 30%.</li>
-            <li>Improved business efficiency by automating key processes such as rate adjustments during shift creation.</li>
-            <li>Participated in agile development, coding, and testing practices, delivering high-quality software solutions on time.</li>
+            <li>Built location picker serving 1,000+ workers/day, cutting hiring costs by 20% for 6,000+ businesses.</li>
+            <li>Automated public holiday rates, reducing payment team workload by 80%.</li>
+            <li>On-call engineer resolving critical production issues, reducing customer tickets by 30%.</li>
         </ul>
     </div>
     <div class="mt-4 md:mt-0 font-label text-xs text-on-surface-variant text-right md:text-left flex flex-col items-end md:items-start">
@@ -442,10 +421,8 @@ document.addEventListener('DOMContentLoaded', function () {
         <p class="font-label text-xs text-on-surface-variant uppercase tracking-widest mt-1">Junior Backend Engineer</p>
         <p class="font-label text-xs text-on-surface-variant uppercase tracking-widest mt-1">Nov 2021 – Jan 2024 | Melbourne, Australia (Remote)</p>
         <ul class="list-disc ml-6 mt-2 text-sm text-on-surface-variant">
-            <li>Improved the performance of the User Profile module by 90% through a complete redesign.</li>
-            <li>Developed the RateAs feature for PermAd, reducing manager evaluation time by 40%.</li>
-            <li>Monitored and diagnosed live system issues, improving uptime and reducing downtime by 30%.</li>
-            <li>Partnered with product, QA, and design teams to implement cohesive solutions.</li>
+            <li>Redesigned User Profile module, improving performance by 90%.</li>
+            <li>Built RateAs feature for PermAd, cutting manager evaluation time by 40%.</li>
         </ul>
     </div>
     <div class="mt-4 md:mt-0 font-label text-sm text-primary">Nov 2021 – Jan 2024</div>
@@ -456,12 +433,8 @@ document.addEventListener('DOMContentLoaded', function () {
         <h3 class="text-xl font-bold">AIA Group</h3>
         <p class="font-label text-xs text-on-surface-variant uppercase tracking-widest mt-1">Fullstack Node.js Engineer</p>
         <ul class="list-disc ml-6 mt-2 text-sm text-on-surface-variant">
-            <li>Jan 2021 – Jan 2022 | Singapore</li>
-            <li>Developed an e-signature module for iRecruit, enabling 7,000+ insurance agents to sign documents digitally, reducing manual document handling time by 70%.</li>
-            <li>Built an online meeting module for iRecruit, improving scheduling efficiency by 60%.</li>
-            <li>Enhanced backend documentation using Postman and Swagger.</li>
-            <li>Contributed to 70% code coverage in unit testing for iRecruit.</li>
-            <li>Collaborated with cross-functional teams to deliver system updates.</li>
+            <li>Built e-signature module for iRecruit, enabling 7,000+ agents to sign digitally (70% faster).</li>
+            <li>Developed online meeting module, improving scheduling efficiency by 60%.</li>
         </ul>
     </div>
     <div class="mt-4 md:mt-0 font-label text-sm text-primary">Jan 2021 – Jan 2022</div>
@@ -472,11 +445,8 @@ document.addEventListener('DOMContentLoaded', function () {
         <h3 class="text-xl font-bold">Quark Spark Technologies</h3>
         <p class="font-label text-xs text-on-surface-variant uppercase tracking-widest mt-1">Laravel Developer</p>
         <ul class="list-disc ml-6 mt-2 text-sm text-on-surface-variant">
-            <li>Nov 2019 – Dec 2020 | Singapore</li>
-            <li>Developed and designed an end-to-end user guide microservice using Lumen, serving 3,000+ Clickargo users.</li>
-            <li>Built a CSV converter for the Data Table module on Clickargo, automating data import/export processes.</li>
-            <li>Collaborated with product teams to iterate on new features.</li>
-            <li>Ensured smooth deployment of microservices by following agile development practice.</li>
+            <li>Built user guide microservice using Lumen, serving 3,000+ Clickargo users.</li>
+            <li>Automated data import/export with a CSV converter for the Data Table module.</li>
         </ul>
     </div>
     <div class="mt-4 md:mt-0 font-label text-sm text-primary">Nov 2019 – Dec 2020</div>
@@ -525,4 +495,81 @@ document.addEventListener('DOMContentLoaded', function () {
             </div>
 </div>
 </footer>
+<!-- Terminal overlay -->
+<div id="terminal-overlay" class="fixed inset-0 z-[100] bg-black/80 backdrop-blur-sm hidden items-center justify-center p-8" style="display:none">
+<div class="w-full max-w-2xl bg-[#0a0a0a] border border-outline-variant/30 rounded-lg shadow-2xl overflow-hidden">
+<div class="flex items-center gap-2 px-4 py-3 bg-[#1a1a1a] border-b border-outline-variant/20">
+<div class="w-3 h-3 rounded-full bg-[#ff5f57] cursor-pointer" id="terminal-close"></div>
+<div class="w-3 h-3 rounded-full bg-[#febc2e]"></div>
+<div class="w-3 h-3 rounded-full bg-[#28c840]"></div>
+<span class="ml-4 font-label text-xs text-on-surface-variant">angel@portfolio ~ %</span>
+</div>
+<div class="p-6 font-mono text-sm text-green-400 h-80 overflow-y-auto" id="terminal-output">
+<div class="text-on-surface-variant mb-2">$ cat about.txt</div>
+</div>
+</div>
+</div>
+<script>
+// Mobile menu toggle
+document.getElementById('mobile-menu-btn')?.addEventListener('click', function() {
+    const menu = document.getElementById('mobile-menu');
+    menu.classList.toggle('hidden');
+});
+document.querySelectorAll('#mobile-menu a').forEach(a => {
+    a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden'));
+});
+
+// Terminal animation
+const termLines = [
+    { text: '> Name: Angel Lee', delay: 50 },
+    { text: '> Role: Backend Engineer', delay: 50 },
+    { text: '> Experience: 5+ years', delay: 50 },
+    { text: '> Stack: Kotlin, Node.js, TypeScript, Microservices', delay: 40 },
+    { text: '> Ex: AIA Singapore, Supp App', delay: 50 },
+    { text: '', delay: 200 },
+    { text: '> Impact:', delay: 80 },
+    { text: '  - 90% performance boost (User Profile redesign)', delay: 40 },
+    { text: '  - 80% workload reduction (payment automation)', delay: 40 },
+    { text: '  - 20% cost savings (geolocation optimization)', delay: 40 },
+    { text: '', delay: 200 },
+    { text: '> Side project: Wortheld - a pixel art RPG for learning German', delay: 35 },
+    { text: '  1,300+ words | 12 Kapitel | A1 to B2', delay: 40 },
+    { text: '', delay: 200 },
+    { text: '> Status: Open to opportunities', delay: 50 },
+    { text: '> Contact: leexiao62@gmail.com', delay: 40 },
+    { text: '', delay: 300 },
+    { text: '$ _', delay: 0 },
+];
+let termOpen = false;
+document.getElementById('terminal-btn')?.addEventListener('click', function() {
+    const overlay = document.getElementById('terminal-overlay');
+    const output = document.getElementById('terminal-output');
+    if (termOpen) { overlay.style.display = 'none'; termOpen = false; return; }
+    termOpen = true;
+    overlay.style.display = 'flex';
+    output.innerHTML = '<div class="text-on-surface-variant mb-2">$ cat about.txt</div>';
+    let i = 0;
+    function typeLine() {
+        if (i >= termLines.length || !termOpen) return;
+        const line = termLines[i++];
+        const el = document.createElement('div');
+        el.className = line.text.startsWith('>') ? 'text-green-400' : line.text.startsWith('  ') ? 'text-primary/80 pl-2' : 'text-on-surface-variant';
+        output.appendChild(el);
+        let c = 0;
+        function typeChar() {
+            if (c < line.text.length) { el.textContent = line.text.slice(0, ++c); setTimeout(typeChar, line.delay); }
+            else { output.scrollTop = output.scrollHeight; setTimeout(typeLine, 150); }
+        }
+        typeChar();
+    }
+    setTimeout(typeLine, 500);
+});
+document.getElementById('terminal-close')?.addEventListener('click', function() {
+    document.getElementById('terminal-overlay').style.display = 'none';
+    termOpen = false;
+});
+document.getElementById('terminal-overlay')?.addEventListener('click', function(e) {
+    if (e.target === this) { this.style.display = 'none'; termOpen = false; }
+});
+</script>
 </body></html>
