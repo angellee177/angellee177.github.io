@@ -98,9 +98,9 @@
         <div class="hidden md:flex items-center gap-8 font-label text-sm font-medium tracking-tight" id="navbar-links">
             <a class="nav-link text-primary border-b-2 border-primary pb-1" href="#home" data-section="home">Home</a>
             <a class="nav-link text-[#acabaa] hover:text-[#e7e5e4] transition-colors duration-200" href="#about" data-section="about">About</a>
-            <a class="nav-link text-[#acabaa] hover:text-[#e7e5e4] transition-colors duration-200" href="#tech" data-section="tech">Tech</a>
             <a class="nav-link text-[#acabaa] hover:text-[#e7e5e4] transition-colors duration-200" href="#projects" data-section="projects">Projects</a>
-            <a class="nav-link text-[#acabaa] hover:text-[#e7e5e4] transition-colors duration-200" href="#architecture" data-section="architecture">Architecture</a>
+            <a class="nav-link text-[#acabaa] hover:text-[#e7e5e4] transition-colors duration-200" href="#tech" data-section="tech">Tech</a>
+
             <a class="nav-link text-[#acabaa] hover:text-[#e7e5e4] transition-colors duration-200" href="#contact" data-section="contact">Contact</a>
         </div>
         <div class="flex items-center gap-4">
@@ -113,7 +113,7 @@
 <script>
 // Scrollspy for active navbar
 document.addEventListener('DOMContentLoaded', function () {
-    const sections = ['home', 'about', 'tech', 'projects', 'architecture', 'contact'];
+    const sections = ['home', 'about', 'projects', 'tech', 'contact'];
     const navLinks = Array.from(document.querySelectorAll('.nav-link'));
     const sectionEls = sections.map(id => document.getElementById(id));
     const activeClass = 'text-primary border-b-2 border-primary pb-1';
@@ -197,13 +197,7 @@ document.addEventListener('DOMContentLoaded', function () {
 <div class="md:col-span-8 space-y-12">
 <div class="space-y-6 text-xl leading-relaxed">
 <p class="text-on-surface-variant">
-    Backend Engineer with over <span class="text-on-surface font-semibold">5 years of experience</span>, I specialize in designing and building scalable solutions that drive efficiency and business growth. I've contributed to platforms that empower thousands of users, particularly in the hospitality and financial sectors, helping businesses streamline operations and reduce costs.
-</p>
-<p>
-    At Supp App, I successfully developed the location picker feature and public holiday rate automation, improving workforce management and reducing administrative burdens by up to 80%. My technical expertise extends to optimizing backend systems, ensuring performance improvements of over 90% in critical user-facing modules.
-</p>
-<p>
-    With a solid foundation in Kotlin, Node.js, JavaScript and microservices, I'm passionate about solving complex problems, collaborating with cross-functional teams, and delivering solutions that scale. Whether it’s enhancing user experiences or simplifying processes, I’m dedicated to driving impact through technology.
+    Backend Engineer with <span class="text-on-surface font-semibold">5+ years</span> building scalable systems in Kotlin, Node.js and microservices. I’ve shipped platforms serving thousands of users across hospitality and fintech — cutting operational costs by 80% and boosting system performance by 90%.
 </p>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
@@ -414,67 +408,6 @@ document.addEventListener('DOMContentLoaded', function () {
 <div class="font-label text-[10px] text-on-surface-variant mb-2">IMPACT_METRIC</div>
 <div class="text-3xl font-bold text-secondary">80% <span class="text-xs font-normal">Manual Reduction</span></div>
 <div class="text-xs text-on-surface-variant mt-1 italic">Automated validation for Payment Teams</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Section 5: Architecture Deep Dive -->
-<section class="px-8 md:px-16 max-w-[1440px] mx-auto bg-surface-container-low/30 py-24" id="architecture">
-<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-<div class="space-y-8">
-<h2 class="font-headline text-3xl font-bold tracking-tighter text-primary uppercase">Architecture Deep Dive</h2>
-<div class="space-y-6">
-<div class="flex gap-4">
-<span class="text-primary font-label pt-1 text-sm">01</span>
-<div>
-<h3 class="text-xl font-bold mb-2">CQRS &amp; Event Sourcing</h3>
-<p class="text-on-surface-variant">Decoupling write and read operations to ensure horizontal scalability. Utilizing event logs as the single source of truth for auditability and replayability.</p>
-</div>
-</div>
-<div class="flex gap-4">
-<span class="text-primary font-label pt-1 text-sm">02</span>
-<div>
-<h3 class="text-xl font-bold mb-2">Fault Tolerance</h3>
-<p class="text-on-surface-variant">Implementing circuit breakers and dead-letter queues to prevent cascading failures in distributed environments.</p>
-</div>
-</div>
-<div class="flex gap-4">
-<span class="text-primary font-label pt-1 text-sm">03</span>
-<div>
-<h3 class="text-xl font-bold mb-2">The CAP Trade-off</h3>
-<p class="text-on-surface-variant">Deep understanding of Availability vs Consistency. Choosing CP for financial ledgers and AP for user notification systems.</p>
-</div>
-</div>
-</div>
-</div>
-<!-- Conceptual Diagram -->
-<div class="relative p-8 bg-surface-container-lowest border border-outline-variant/20 rounded-sm font-label text-[10px]">
-<div class="flex justify-between items-center mb-10 pb-4 border-b border-outline-variant/10">
-<span class="text-on-surface-variant">EVENT-DRIVEN FLOW DIAGRAM_v2.0</span>
-<span class="text-secondary">SYSTEM: LIVE</span>
-</div>
-<div class="flex flex-col gap-12 items-center">
-<div class="px-6 py-3 border border-primary text-primary">CLIENT_GATEWAY</div>
-<div class="w-px h-12 bg-outline-variant/30 relative">
-<div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-2 h-2 bg-primary rotate-45"></div>
-</div>
-<div class="flex gap-8">
-<div class="px-4 py-8 bg-surface-container-high border-t-2 border-primary-container text-center w-32">CMD_SERVICE<br/>(WRITE)</div>
-<div class="flex items-center">
-<div class="h-px w-20 bg-secondary relative">
-<div class="absolute right-0 top-1/2 -translate-y-1/2 w-2 h-2 bg-secondary rounded-full"></div>
-</div>
-</div>
-<div class="px-4 py-8 bg-surface-container-high border-t-2 border-secondary text-center w-32">KAFKA_BUS</div>
-<div class="flex items-center">
-<div class="h-px w-20 bg-secondary relative">
-<div class="absolute right-0 top-1/2 -translate-y-1/2 w-2 h-2 bg-secondary rounded-full"></div>
-</div>
-</div>
-<div class="px-4 py-8 bg-surface-container-high border-t-2 border-primary text-center w-32">PROJ_SERVICE<br/>(READ)</div>
-</div>
-<div class="w-px h-12 bg-outline-variant/30"></div>
-<div class="px-6 py-3 border border-outline-variant/50 text-on-surface-variant">ELASTICSEARCH_CLUSTER</div>
 </div>
 </div>
 </div>
