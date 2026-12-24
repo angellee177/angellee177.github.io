@@ -99,7 +99,7 @@
             <a class="nav-link text-primary border-b-2 border-primary pb-1" href="#home" data-section="home">Home</a>
             <a class="nav-link text-[#acabaa] hover:text-[#e7e5e4] transition-colors duration-200" href="#about" data-section="about">About</a>
             <a class="nav-link text-[#acabaa] hover:text-[#e7e5e4] transition-colors duration-200" href="#tech" data-section="tech">Tech</a>
-            <!-- <a class="nav-link text-[#acabaa] hover:text-[#e7e5e4] transition-colors duration-200" href="#projects" data-section="projects">Projects</a> -->
+            <a class="nav-link text-[#acabaa] hover:text-[#e7e5e4] transition-colors duration-200" href="#projects" data-section="projects">Projects</a>
             <a class="nav-link text-[#acabaa] hover:text-[#e7e5e4] transition-colors duration-200" href="#architecture" data-section="architecture">Architecture</a>
             <a class="nav-link text-[#acabaa] hover:text-[#e7e5e4] transition-colors duration-200" href="#contact" data-section="contact">Contact</a>
         </div>
@@ -329,20 +329,51 @@ document.addEventListener('DOMContentLoaded', function () {
     <div class="mt-2 text-sm text-on-surface-variant">Available upon request</div>
 </div>
 </section>
-<!-- Section 4: Key Projects (Google Interview Style) -->
-<!-- <section class="px-8 md:px-16 max-w-[1440px] mx-auto" id="projects">
+<!-- Section 4: Projects -->
+<section class="px-8 md:px-16 max-w-[1440px] mx-auto" id="projects">
 <div class="flex justify-between items-end mb-16">
 <h2 class="font-headline text-3xl font-bold tracking-tighter text-primary uppercase">Projects</h2>
-<span class="font-label text-[10px] text-on-surface-variant">SELECTED CASE STUDIES</span>
+<span class="font-label text-[10px] text-on-surface-variant">SELECTED WORK</span>
 </div>
 <div class="space-y-1">
+<!-- Wortheld -->
+<a href="https://angellee177.github.io/deutsch_rpg_game/" target="_blank" class="group grid grid-cols-1 md:grid-cols-12 gap-8 py-12 px-8 bg-surface-container-low hover:bg-surface-container-high transition-colors border-l-4 border-transparent hover:border-primary block no-underline">
+<div class="md:col-span-5 flex items-center">
+<img src="style/img/wortheld-game.png" alt="Wortheld German RPG gameplay" class="rounded-lg shadow-lg w-full object-cover border border-outline-variant/15 group-hover:border-primary/40 transition-colors">
+</div>
+<div class="md:col-span-4 space-y-4 flex flex-col justify-center">
+<div class="flex items-center gap-3">
+<h3 class="text-2xl font-bold text-on-surface">Wortheld</h3>
+<span class="font-label text-[10px] bg-primary/15 text-primary px-2 py-0.5 rounded-sm uppercase tracking-widest">Live</span>
+</div>
+<p class="text-on-surface-variant leading-relaxed">A pixel art RPG for learning German from A1 to B2. Fight monsters by answering grammar questions, learn 1,300+ words, master 12 Netzwerk Neu chapters, and explore 9 areas with bosses that test your German level.</p>
+<div class="grid grid-cols-2 gap-4 pt-2">
+<div>
+<h4 class="font-label text-[10px] text-primary uppercase tracking-widest mb-1">Stack</h4>
+<p class="text-sm font-light italic">Vanilla JS, Supabase, GitHub Pages, Docker</p>
+</div>
+<div>
+<h4 class="font-label text-[10px] text-secondary uppercase tracking-widest mb-1">Features</h4>
+<p class="text-sm font-light italic">Spaced repetition, grammar gate, speech recognition, 12 Kapitel</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-3 flex flex-col justify-center border-l border-outline-variant/15 pl-8">
+<div class="font-label text-[10px] text-on-surface-variant mb-2">CONTENT</div>
+<div class="text-3xl font-bold text-secondary">1,300+ <span class="text-xs font-normal">Words</span></div>
+<div class="text-xs text-on-surface-variant mt-1 italic">12 Kapitel, 67 Grammar Topics</div>
+<div class="text-3xl font-bold text-secondary mt-4">A1 <span class="text-xs font-normal">to B2</span></div>
+<div class="text-xs text-on-surface-variant mt-1 italic">Full CEFR progression with mastery gates</div>
+</div>
+</a>
+<!-- Shift Location -->
 <div class="group grid grid-cols-1 md:grid-cols-12 gap-8 py-12 px-8 bg-surface-container-low hover:bg-surface-container-high transition-colors border-l-4 border-transparent hover:border-primary">
 <div class="md:col-span-1">
-<span class="font-label text-2xl font-bold opacity-20 group-hover:opacity-100 transition-opacity">01</span>
+<span class="font-label text-2xl font-bold opacity-20 group-hover:opacity-100 transition-opacity">02</span>
 </div>
 <div class="md:col-span-7 space-y-4">
 <h3 class="text-2xl font-bold text-on-surface">Shift Location Distance &amp; Shift Picker</h3>
-<p class="text-on-surface-variant leading-relaxed"></p>
+<p class="text-on-surface-variant leading-relaxed">Optimized geolocation distance scaling for shift management.</p>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
 <div>
 <h4 class="font-label text-[10px] text-primary uppercase tracking-widest mb-1">Problem</h4>
@@ -360,9 +391,10 @@ document.addEventListener('DOMContentLoaded', function () {
 <div class="text-xs text-on-surface-variant mt-1 italic">Scaling for 6,000+ Businesses</div>
 </div>
 </div>
+<!-- Regional Rate Validation -->
 <div class="group grid grid-cols-1 md:grid-cols-12 gap-8 py-12 px-8 bg-surface-container-low hover:bg-surface-container-high transition-colors border-l-4 border-transparent hover:border-primary">
 <div class="md:col-span-1">
-<span class="font-label text-2xl font-bold opacity-20 group-hover:opacity-100 transition-opacity">02</span>
+<span class="font-label text-2xl font-bold opacity-20 group-hover:opacity-100 transition-opacity">03</span>
 </div>
 <div class="md:col-span-7 space-y-4">
 <h3 class="text-2xl font-bold text-on-surface">Regional Rate Validation Pipeline</h3>
@@ -384,32 +416,8 @@ document.addEventListener('DOMContentLoaded', function () {
 <div class="text-xs text-on-surface-variant mt-1 italic">Automated validation for Payment Teams</div>
 </div>
 </div>
-<div class="group grid grid-cols-1 md:grid-cols-12 gap-8 py-12 px-8 bg-surface-container-low hover:bg-surface-container-high transition-colors border-l-4 border-transparent hover:border-primary">
-<div class="md:col-span-1">
-<span class="font-label text-2xl font-bold opacity-20 group-hover:opacity-100 transition-opacity">03</span>
 </div>
-<div class="md:col-span-7 space-y-4">
-<h3 class="text-2xl font-bold text-on-surface">High-Performance User Core</h3>
-<p class="text-on-surface-variant leading-relaxed">Architectural refactor for high-concurrency profile access.</p>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
-<div>
-<h4 class="font-label text-[10px] text-primary uppercase tracking-widest mb-1">Strategy</h4>
-<p class="text-sm font-light italic">Transitioned from monolithic queries to optimized read-models with aggressive TTL-based caching.</p>
-</div>
-<div>
-<h4 class="font-label text-[10px] text-secondary uppercase tracking-widest mb-1">Constraint</h4>
-<p class="text-sm font-light italic">Maintained 100% cache consistency using event-driven invalidation logic via Kafka.</p>
-</div>
-</div>
-</div>
-<div class="md:col-span-4 flex flex-col justify-center border-l border-outline-variant/15 pl-8">
-<div class="font-label text-[10px] text-on-surface-variant mb-2">IMPACT_METRIC</div>
-<div class="text-3xl font-bold text-secondary">90% <span class="text-xs font-normal">Speed Boost</span></div>
-<div class="text-xs text-on-surface-variant mt-1 italic">Latency reduced from 1.2s to 120ms</div>
-</div>
-</div>
-</div>
-</section> -->
+</section>
 <!-- Section 5: Architecture Deep Dive -->
 <section class="px-8 md:px-16 max-w-[1440px] mx-auto bg-surface-container-low/30 py-24" id="architecture">
 <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
